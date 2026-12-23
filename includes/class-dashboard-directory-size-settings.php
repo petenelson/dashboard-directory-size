@@ -470,7 +470,7 @@ if ( ! class_exists( 'Dashboard_Directory_Size_Settings' ) ) {
 		static public function section_header( $args ) {
 
 			switch ( $args['id'] ) {
-				case 'help';
+				case 'help':
 					include_once DASHBOARD_DIRECOTRY_SIZE_ROOT . 'admin/partials/admin-help.php';
 					break;
 			}

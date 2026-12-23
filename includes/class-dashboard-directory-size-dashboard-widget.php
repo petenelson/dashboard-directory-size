@@ -146,7 +146,7 @@ if ( ! class_exists( 'Dashboard_Directory_Size_Dashboard_Widget' ) ) {
 									case -1:
 										esc_html_e( 'Error', 'dashboard-directory-size' );
 										break;
-									case 0;
+									case 0:
 										esc_html_e( 'Empty', 'dashboard-directory-size' );
 										break;
 									default:

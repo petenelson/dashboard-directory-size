@@ -52,7 +52,7 @@ class Dashboard_Directory_Size_Command extends Dashboard_Directory_Size_Base_Com
 				case -1:
 					$size = __( 'Error', 'dashboard-directory-size' );
 					break;
-				case 0;
+				case 0:
 					$size = __( 'Empty', 'dashboard-directory-size' );
 					break;
 				default:
